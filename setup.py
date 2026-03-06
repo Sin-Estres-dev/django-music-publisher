@@ -26,7 +26,7 @@ setuptools.setup(
     },
     packages=setuptools.find_packages(exclude=["dmp_project", "docs"]),
     install_requires=(
-        "Django>=3.2.14,<4.0",
+        "Django>=3.2.14,<6.0",
         "requests>=2.28.1",
     ),
     include_package_data=True,
